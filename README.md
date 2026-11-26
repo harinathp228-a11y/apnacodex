@@ -1,5 +1,8 @@
 # apnacodex
 This is my first repository.
-Name = Harinath Prajapati 
-Author = Self 
+<br>
+Name = Harinath Prajapati
+<br> 
+Author = Self
+<br> 
 Tag = apnacollage 
