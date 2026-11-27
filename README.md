@@ -6,3 +6,5 @@ Name = Harinath Prajapati
 Author = Self
 <br> 
 Tag = apnacollage 
+<br>
+Teach by = Shradha khapara 
